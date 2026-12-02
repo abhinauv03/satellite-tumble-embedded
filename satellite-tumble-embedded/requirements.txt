@@ -1,0 +1,2 @@
+numpy
+matplotlib   # optional: only for saving the ISAR image and the thermal plots on the Pi

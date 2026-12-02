@@ -1,0 +1,31 @@
+Python 3.13.5 | numpy 2.2.4 | aarch64
+
+===== PART 1: raw I/Q -> spectrogram -> CNN =====
+
+SLOW sample (75000 pulses = 150 s of radar data, true tumble 0.7 deg/s)
+  Predicted class        : Slow   (MATLAB: Slow)
+  Scores (Pi)            : [0.5584 0.4334 0.0082]
+  Scores (MATLAB)        : [0.5584 0.4334 0.0082]
+  Spectrogram max |diff| : 5.96e-08  (Pi numpy vs MATLAB)
+  Time: spectrogram 19.1 ms + CNN 1.84 ms = 20.9 ms
+
+MEDIUM sample (75000 pulses = 150 s of radar data, true tumble 2.8 deg/s)
+  Predicted class        : Medium   (MATLAB: Medium)
+  Scores (Pi)            : [0.2989 0.6914 0.0097]
+  Scores (MATLAB)        : [0.2989 0.6914 0.0097]
+  Spectrogram max |diff| : 5.96e-08  (Pi numpy vs MATLAB)
+  Time: spectrogram 20.4 ms + CNN 1.84 ms = 22.2 ms
+
+FAST sample (75000 pulses = 150 s of radar data, true tumble 12.8 deg/s)
+  Predicted class        : Fast   (MATLAB: Fast)
+  Scores (Pi)            : [8.4292e-04 3.4042e-02 9.6512e-01]
+  Scores (MATLAB)        : [8.4292e-04 3.4042e-02 9.6512e-01]
+  Spectrogram max |diff| : 5.96e-08  (Pi numpy vs MATLAB)
+  Time: spectrogram 19.8 ms + CNN 1.85 ms = 21.7 ms
+
+Median end-to-end time: 21.7 ms for 150 s of radar data -> 6915x faster than real time
+
+===== PART 2: wideband echo -> ISAR image =====
+Echo: 192 range bins x 2019 pulses (CPI 4.0 s)
+ISAR image formed in 32.0 ms  -> 126x faster than the data arrives
+Saved isar_pi.png

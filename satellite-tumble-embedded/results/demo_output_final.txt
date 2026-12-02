@@ -1,0 +1,43 @@
+==================================================================
+ ONBOARD SPACE DOMAIN AWARENESS - Raspberry Pi 5 demo
+ Raw radar I/Q -> micro-Doppler spectrogram -> CNN -> tumble class
+==================================================================
+
+[1/3] Radar recording: slow tumble
+  Loaded 75000 pulses = 150 s of radar data
+  Spectrogram :   44.4 ms
+  CNN         :   2.67 ms
+  Class probabilities:
+      Slow     55.8 %  ######################
+      Medium   43.3 %  #################
+      Fast      0.8 %  
+  DECISION: Slow   (true: Slow)  -> CORRECT
+  Total 47.1 ms for 150 s of data (3186x faster than real time)
+
+[2/3] Radar recording: medium tumble
+  Loaded 75000 pulses = 150 s of radar data
+  Spectrogram :   20.4 ms
+  CNN         :   2.03 ms
+  Class probabilities:
+      Slow     29.9 %  ############
+      Medium   69.1 %  ############################
+      Fast      1.0 %  
+  DECISION: Medium   (true: Medium)  -> CORRECT
+  Total 22.4 ms for 150 s of data (6691x faster than real time)
+
+[3/3] Radar recording: fast tumble
+  Loaded 75000 pulses = 150 s of radar data
+  Spectrogram :   19.3 ms
+  CNN         :   2.03 ms
+  Class probabilities:
+      Slow      0.1 %  
+      Medium    3.4 %  #
+      Fast     96.5 %  #######################################
+  DECISION: Fast   (true: Fast)  -> CORRECT
+  Total 21.3 ms for 150 s of data (7034x faster than real time)
+
+[ISAR] Wideband echo -> range-Doppler ISAR image
+  192 range bins x 2019 pulses (4.0 s of data) -> ISAR image in 33.9 ms
+  (image file: isar_pi.png, made by pipeline_pi.py)
+
+Done.

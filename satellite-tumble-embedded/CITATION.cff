@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Embedded classification of satellite tumbling state from radar micro-Doppler: simulator, CNN and Raspberry Pi 5 deployment"
+type: software
+authors:
+  - given-names: "Abhinauv"
+    family-names: "V S"          # TODO: check how you want your name written
+  - given-names: "Aditya"
+    family-names: "R"            # TODO: check
+version: "1.0.0"
+date-released: "2026-12-02"      # TODO: update to the release date
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/satellite-tumble-embedded"   # TODO: replace
+keywords:
+  - space domain awareness
+  - micro-Doppler
+  - ISAR
+  - tumbling satellite
+  - convolutional neural network
+  - Raspberry Pi
