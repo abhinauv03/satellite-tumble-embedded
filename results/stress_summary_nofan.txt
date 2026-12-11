@@ -1,0 +1,6 @@
+
+=== SUSTAINED LOAD SUMMARY ===
+Completed 146 full runs (131400 images) in 300 s
+Log samples: 60 | max temp 86.2 C | samples with throttle flags: 48 | CPU clock 1500-2400 MHz
+First run : Latency per image (ms)       : mean 1.92 | median 1.89 | p95 1.96 | max 2.44
+Last run  : Latency per image (ms)       : mean 2.38 | median 1.99 | p95 2.91 | max 14.39
