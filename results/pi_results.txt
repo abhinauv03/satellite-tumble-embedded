@@ -1,0 +1,30 @@
+=== Date: Sat 14 Nov 22:36:32 IST 2026
+=== Pi model: Raspberry Pi 5 Model B Rev 1.1
+=== CPU cores: 4
+=== Before: temp=56.0'C | throttled=0x0 | frequency(0)=1600017024
+
+=== Single golden image ===
+File      : golden/img_01.bin
+Predicted : Medium
+Scores    : slow 0.1969  medium 0.4905  fast 0.3126
+Inference : 20.78 ms
+MATLAB reference (file, true_class, score_slow, score_medium, score_fast):
+img_01.bin,0,0.1966492,0.4905172,0.3128335
+
+=== Full test (900 images) ===
+
+===== RESULTS on 900 test images =====
+Pi accuracy                  : 61.00 %
+Same class as MATLAB         : 100.00 %  (900 of 900)
+Max |score difference|       : 5.39e-04  (vs MATLAB)
+Latency per image (ms)       : mean 1.94 | median 1.79 | p95 1.90 | max 13.33
+Throughput                   : 514.7 images/s
+Peak memory (RSS, incl. data): 60.0 MB
+Accuracy by SNR level        :
+    -42 dB : 34.4 %  (180 images)
+    -36 dB : 40.0 %  (180 images)
+    -30 dB : 56.1 %  (180 images)
+    -24 dB : 86.7 %  (180 images)
+    -18 dB : 87.8 %  (180 images)
+
+=== After: temp=64.8'C | throttled=0x0 | frequency(0)=2400037120
