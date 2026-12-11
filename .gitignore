@@ -1,0 +1,11 @@
+# large or regenerated files
+*.mat
+*.bin
+*.zip
+codegen/
+pi_package/
+pi_extra/
+slprj/
+*.asv
+*.tmp
+__pycache__/
